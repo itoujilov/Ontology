@@ -1,5 +1,11 @@
 export const languages = [
   { code: "en", name: "English" },
   { code: "de", name: "Deutsch" },
-  { code: "fr", name: "Français" }
+  { code: "es", name: "Español" },
+  { code: "fr", name: "Français" },
+  { code: "hi", name: "हिन्दी" },
+  { code: "ja", name: "日本語" },
+  { code: "pt", name: "Português" },
+  { code: "ru", name: "Русский" },
+  { code: "zh", name: "中文" }
 ] as const;
