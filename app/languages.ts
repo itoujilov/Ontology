@@ -4,6 +4,7 @@ export const languages = [
   { code: "de", name: "Deutsch" },
   { code: "es", name: "Español" },
   { code: "fr", name: "Français" },
+  { code: "he", name: "עברית" },
   { code: "hi", name: "हिन्दी" },
   { code: "ja", name: "日本語" },
   { code: "pt", name: "Português" },

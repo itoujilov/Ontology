@@ -10,13 +10,14 @@ interface Properties {
 }
 
 export function Editor({ initialHTML, onSave, language }: Properties) {
+  const rtlLanguages = new Set(["ar", "fa", "he"]);
 
   const editor = useEditor(
     {
       content: initialHTML,
       extensions: [StarterKit],
       immediatelyRender: false, // prevents SSR hydration mismatch
-      textDirection: language === "ar" ? "rtl" : "ltr", // or "auto"
+      textDirection: rtlLanguages.has(language) ? "rtl" : "ltr" // or "auto"
     },
     [language]
   );
