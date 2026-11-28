@@ -8,6 +8,7 @@ export const languages = [
   { code: "he", name: "עברית" },
   { code: "hi", name: "हिन्दी" },
   { code: "ja", name: "日本語" },
+  { code: "pl", name: "Polski" },
   { code: "pt", name: "Português" },
   { code: "ru", name: "Русский" },
   { code: "yue", name: "粵語" },
