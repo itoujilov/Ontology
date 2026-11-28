@@ -3,6 +3,7 @@ export const languages = [
   { code: "ar", name: "العربية" },
   { code: "de", name: "Deutsch" },
   { code: "es", name: "Español" },
+  { code: "fa", name: "فارسی" },
   { code: "fr", name: "Français" },
   { code: "he", name: "עברית" },
   { code: "hi", name: "हिन्दी" },
