@@ -1,7 +1,6 @@
 "use client";
 
 import { useEditor, EditorContent } from "@tiptap/react";
-import { useEffect } from "react";
 import StarterKit from "@tiptap/starter-kit";
 
 interface Properties {
@@ -11,24 +10,16 @@ interface Properties {
 }
 
 export function Editor({ initialHTML, onSave, language }: Properties) {
-  const dir = language === "ar" ? "rtl" : "ltr";
 
-  const editor = useEditor({
-    content: initialHTML,
-    extensions: [StarterKit],
-    immediatelyRender: false, // prevents SSR hydration mismatch
-    editorProps: { attributes: { dir } },
-  });
-
-  // Update the attribute dynamically if the user switches languages
-  // while the editor is already mounted.
-  useEffect(() => {
-    if (editor) {
-      editor.setOptions({
-        editorProps: { attributes: { dir } },
-      });
-    }
-  }, [editor, dir]);
+  const editor = useEditor(
+    {
+      content: initialHTML,
+      extensions: [StarterKit],
+      immediatelyRender: false, // prevents SSR hydration mismatch
+      textDirection: language === "ar" ? "rtl" : "ltr", // or "auto"
+    },
+    [language]
+  );
 
   if (!editor) return null;
   return (
