@@ -11,6 +11,7 @@ export const languages = [
   { code: "pl", name: "Polski" },
   { code: "pt", name: "Português" },
   { code: "ru", name: "Русский" },
+  { code: "uk", name: "Українська" },
   { code: "yue", name: "粵語" },
   { code: "zh", name: "中文" }
 ] as const;
