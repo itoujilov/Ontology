@@ -24,6 +24,7 @@ export function MultilingualEditor({ initialContent, onSave }: Properties) {
         key={language} // reinitialize editor when language changes
         initialHTML={content[language]}
         onSave={handleSave}
+        language={language}
       />
     </div>
   );
